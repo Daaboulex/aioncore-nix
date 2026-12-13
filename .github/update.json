@@ -1,0 +1,27 @@
+{
+  "package": "aioncore",
+  "upstream": {
+    "type": "github-release",
+    "owner": "iOfficeAI",
+    "repo": "AionCore"
+  },
+  "packageFile": "package.nix",
+  "hashes": [
+    "hash",
+    "cargoHash"
+  ],
+  "verify": {
+    "binary": "aioncore",
+    "args": "--version"
+  },
+  "description": "AionCore packaged for NixOS - local runtime backend powering AionUi",
+  "topics": [
+    "nix",
+    "nixos",
+    "flake",
+    "aioncore",
+    "aionui",
+    "rust",
+    "ai-agents"
+  ]
+}
