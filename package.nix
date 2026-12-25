@@ -50,6 +50,9 @@ rustPlatform.buildRustPackage {
     "aionui-app"
   ];
 
+  # why: tests write a script and start it, and a test in another thread that starts a program then holds the file open
+  useNextest = true;
+
   meta = with lib; {
     description = "Local runtime backend service powering AionUi";
     homepage = "https://github.com/iOfficeAI/AionCore";
