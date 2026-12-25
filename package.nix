@@ -50,9 +50,6 @@ rustPlatform.buildRustPackage {
     "aionui-app"
   ];
 
-  # Tests spawn local servers/subprocesses outside sandboxed build assumptions.
-  doCheck = false;
-
   meta = with lib; {
     description = "Local runtime backend service powering AionUi";
     homepage = "https://github.com/iOfficeAI/AionCore";
