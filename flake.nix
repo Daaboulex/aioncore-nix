@@ -38,7 +38,6 @@
           };
 
           checks.smoke = pkgs.runCommand "aioncore-smoke" { } ''
-            ${pkgs.lib.getExe self'.packages.default} --version
             ${pkgs.lib.getExe self'.packages.default} capabilities >/dev/null
             touch "$out"
           '';

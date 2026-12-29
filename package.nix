@@ -11,6 +11,7 @@
   xz,
   zlib,
   zstd,
+  versionCheckHook,
 }:
 
 let
@@ -52,6 +53,9 @@ rustPlatform.buildRustPackage {
 
   # why: tests write a script and start it, and a test in another thread that starts a program then holds the file open
   useNextest = true;
+
+  nativeInstallCheckInputs = [ versionCheckHook ];
+  doInstallCheck = true;
 
   meta = with lib; {
     description = "Local runtime backend service powering AionUi";

@@ -10,10 +10,6 @@
     "hash",
     "cargoHash"
   ],
-  "verify": {
-    "binary": "aioncore",
-    "args": "--version"
-  },
   "description": "AionCore packaged for NixOS - local runtime backend powering AionUi",
   "topics": [
     "nix",
