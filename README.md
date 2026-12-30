@@ -41,6 +41,11 @@ aioncore capabilities
 aioncore doctor
 ```
 
+The package brings the Node its agents and `npx` tools run on, `pandoc` for
+turning Word files into Markdown, and the commands that open a folder in the
+file manager. Upstream's own default downloads a Node that NixOS cannot start;
+`--managed-resources-mode download` still asks for that one.
+
 ## Known limits
 
 - Only `x86_64-linux` and `aarch64-linux` are declared.
